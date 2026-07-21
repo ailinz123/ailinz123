@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Ailinz 👋
 
-<!--
-**ailinz123/ailinz123** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Automotive Business Analytics | EV Retail Operations | Business Intelligence**
 
-Here are some ideas to get you started:
+A background in Mathematics and Applied Mathematics and professional experience in new energy vehicle industry business analysis.
+Currently developing skills in SQL, Python, Power BI, and databases.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus Areas
+
+- EV retail operations and sales funnel analytics
+- Sales operations and business intelligence
+- Automotive market and customer analysis
+
+## Tools
+
+`SQL` `Python` `Power BI` `Excel` `R` `SQL Server`
+
+## Portfolio Projects
+
+- EV Retail Operations Analytics 
+- NEV Market Monthly Monitor *(Planned)*
+- Automotive Delivery Risk and Inventory Allocation *(Planned)*
+- Sales Channel and Campaign Analytics *(Planned)*
+- Automotive Review and Preference Analytics *(Planned)*
+
+> Projects use public, licensed, sample, or synthetic data only.  
+> No confidential employer or customer data is included.
